@@ -2,11 +2,6 @@
 
 A full-stack **Student Management System** built with **MongoDB, Express, React, and Node.js**. It supports complete **CRUD operations** (Create, Read, Update, Delete) on student records, with a React frontend (Bootstrap 5, React Router v6, Formik + Yup) talking to an Express/Mongoose REST API backed by MongoDB.
 
-## Members
-- Mustafa Fawwaz (BSSE23036)
-- Hafiz Muhammad Saad Irfan (BSSE23082)
-- Suhaib Kashif (BSSE23108)
-
 ## Features
 - View all students with detailed cards
 - Add new students with form validation
